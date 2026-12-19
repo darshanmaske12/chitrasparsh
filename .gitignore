@@ -1,0 +1,13 @@
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+backend/node_modules/
+backend/.env
+backend/data/db.json
+backend/data/*.corrupt-*
+backend/data/*.tmp-*
+backend/uploads/*
+.DS_Store
+Thumbs.db
+*.log
